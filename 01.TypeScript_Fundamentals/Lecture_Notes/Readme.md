@@ -3,56 +3,49 @@
 
 ## Overview
 
-This folder contains detailed technical lecture notes covering fundamental and advanced concepts of TypeScript.
+This section contains lecture notes and learning resources for TypeScript fundamentals and advanced concepts.
 
-The lectures are prepared topic-wise to provide a structured understanding of TypeScript, with clear explanations, syntax, practical code examples, program outputs and interview-related concepts.
+These materials are designed to build a strong understanding of TypeScript and prepare for Playwright automation testing.
 
-These learning materials are intended to build a strong programming foundation for developing automation test scripts using Playwright with TypeScript.
+The collection includes detailed lecture documents, visual explanations, and revision materials.
 
-## Lecture Contents
+## Learning Materials
 
-### 01. TypeScript Fundamentals
+### 1. Installation and Setup
 
-Introduction to TypeScript, JavaScript comparison, development setup, basic syntax, variables, data types, operators, conditional statements, loops and functions.
+- **000. TypeScript Complete Installation and Setup Guide**  
+  Covers Node.js, npm, TypeScript installation, Visual Studio Code setup, PowerShell commands, and the first TypeScript program.
 
-### 02. Arrays, Tuples and Objects
+### 2. Playwright Automation Testing
 
-Arrays, array operations, tuples, object types, optional and readonly properties, destructuring, spread and rest operators.
+- **001. TypeScript Playwright Automation Interview Syllabus**  
+  Covers the TypeScript topics required for Playwright automation testing interview preparation.
 
-### 03. TypeScript Type System
+### 3. TypeScript Objects and Interfaces
 
-Type aliases, interfaces, union and intersection types, literal types, enums, special types, type assertions, type narrowing, optional chaining, nullish coalescing and utility types.
+- **04. TypeScript Objects and Interfaces Lecture**  
+  Explains objects, interfaces, and their usage in TypeScript.
 
-### 04. Object-Oriented Programming
+### 4. TypeScript Type System
 
-Classes, objects, constructors, access modifiers, readonly and static members, inheritance, encapsulation, abstraction, polymorphism, abstract classes and interfaces with classes.
+- **05. TypeScript Type System Module**  
+  Covers important TypeScript type system concepts with examples.
 
-### 05. Advanced TypeScript
+### 5. JavaScript Promise Execution Flow
 
-Advanced TypeScript concepts, including generics, modules, asynchronous programming, Promises, async/await and error handling.
+- **07. JavaScript Promise Execution Flow Infographic**  
+  Provides a visual explanation of JavaScript Promise execution flow.
 
-### 06. Generics and Modules
+### 6. Promises and Asynchronous Programming
 
-Generic functions, generic types, reusable code, modules, imports and exports.
+- **08. Promises, Async/Await, Try/Catch and Finally Lecture**  
+  Explains Promises, async/await, error handling, and finally blocks.
 
-### 07. Promises, Async/Await and Error Handling
+### 7. TypeScript Utility Types
 
-Promise creation, Promise states, resolve and reject, Promise chaining, then, catch, finally, async functions, await and try-catch error handling.
-
-### 08. JSON and API Response Types
-
-Working with JSON data, Fetch API, HTTP responses, status codes, interfaces for API responses and handling asynchronous API calls.
-
-## Learning Approach
-
-The lectures are organized to explain concepts step by step.
-
-Each lecture includes relevant explanations and practical examples to help understand how TypeScript features work and how they can be applied in programming.
+- **TypeScript Utility Types Mind Map (PDF)**  
+  Provides a visual mind map for quick revision of TypeScript Utility Types.
 
 ## Purpose
 
-These lecture notes are part of my Automation Testing Portfolio and provide the conceptual foundation required for Playwright automation using TypeScript.
-
----
-
-*Part of my Automation Testing Portfolio.*
+These learning resources provide structured study material, practical examples, and visual references to strengthen TypeScript knowledge before moving to Playwright automation testing.
