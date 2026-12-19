@@ -57,20 +57,23 @@ The goal is to understand JavaScript concepts through simple explanations, examp
 
 ## Repository Structure
 
-```text
-JavaScript_Fundamentals/
+02_JavaScript_Fundamentals/
 │
-├── README.md
+├── 01_Environment_Setup/
+│   └── 01_Environment_Setup.md
 │
-├── Lecture-Notes/
-│   └── JavaScript Lecture Notes
+├── 02_Lecture_Notes/
+│   ├── JavaScript Fundamentals Part 1.docx
+│   └── JavaScript Fundamentals Part 2.docx
 │
-└── Programs/
-    ├── README.md
-    ├── 001.Variables.js
-    ├── 002.DataTypes.js
-    ├── 003.Operators.js
-    └── ...
+├── 03_Programs/
+│   ├── README.md
+│   ├── 001.Variables.js
+│   ├── 002.DataTypes.js
+│   ├── 003.Operators.js
+│   └── ...
+│
+└── README.md
 ```
 
 ## Environment Requirements
