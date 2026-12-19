@@ -57,6 +57,10 @@ The goal is to understand JavaScript concepts through simple explanations, examp
 
 ## Repository Structure
 
+
+## Repository Structure
+
+```text
 02_JavaScript_Fundamentals/
 │
 ├── 01_Environment_Setup/
@@ -74,6 +78,8 @@ The goal is to understand JavaScript concepts through simple explanations, examp
 │   └── ...
 │
 └── README.md
+```
+
 ```
 
 ## Environment Requirements
